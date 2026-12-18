@@ -1,18 +1,18 @@
-# SUPflix · estudo de catálogo responsivo
+# SUPflix · Responsive catalog study
 
-Interface estática com páginas de filmes, séries e animes. O foco do exercício é ajustar a quantidade de capas visíveis conforme a largura disponível.
+A static movie, TV and anime catalog. The carousel adjusts the number of visible covers to fit the viewport.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
-# Python 3 · Ctrl+C encerra o servidor
+# Python 3 · Press Ctrl+C to stop the server
 python -m http.server 8000 --bind 127.0.0.1 --directory "Netflix Clone/public"
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Abra [a página local](http://127.0.0.1:8000/index.html). Redimensione a janela entre 599 e 600 px e depois entre 999 e 1000 px. Em `js/owl/setup.js`, o carrossel passa de duas para três e depois cinco capas.
+Open the [local preview](http://127.0.0.1:8000/index.html). Resize the window from 599 to 600 px and then from 999 to 1,000 px. The breakpoints in `js/owl/setup.js` take the carousel from two covers to three and then five.
 
-Se as capas aparecerem empilhadas, confira no painel de rede se jQuery, Owl Carousel e o arquivo de configuração carregaram nessa ordem. Se o console indicar `owl is not defined`, examine o registro do evento de rolagem depois da inicialização.
+If the covers stack vertically, check the Network panel. jQuery must load first, followed by Owl Carousel and the setup script. If the console reports `owl is not defined`, inspect the wheel handler registered after initialization.

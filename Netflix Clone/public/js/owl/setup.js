@@ -2,7 +2,7 @@ $('.owl-carousel').owlCarousel({
     loop:true,
     margin:5,
     nav:false,
-    // Cada chave indica a largura mínima da janela para essa quantidade de capas.
+    // Each key is the minimum viewport width for this number of covers.
     responsive:{
         0:{
             items:2
